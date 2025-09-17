@@ -1,0 +1,10 @@
+{
+  "name": "premibel/vitewptheme",
+  "description": "Blank Theme using Vite.js",
+  "type": "wordpress-theme",
+  "autoload": {
+    "psr-4": {
+      "App\\": "App/"
+    }
+  }
+}
